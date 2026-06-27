@@ -1,0 +1,2 @@
+.pw-meter { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 8px; }
+.pw-meter span { display: block; height: 100%; width: 0; transition: width .25s, background .25s; }

@@ -1,0 +1,8 @@
+.contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 28px; align-items: start; }
+.ci-card { display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.ci-card:last-child { border-bottom: none; }
+.ci-card .ic { width: 46px; height: 46px; border-radius: var(--r); background: var(--orange-tint); color: var(--orange-deep); display: grid; place-items: center; font-size: 1.15rem; flex-shrink: 0; }
+.ci-card b { display: block; }
+.ci-card span { color: var(--muted); font-size: .92rem; }
+.map { margin-top: 18px; border-radius: var(--r); overflow: hidden; height: 180px; background: repeating-linear-gradient(45deg, var(--cream-2), var(--cream-2) 12px, var(--cream) 12px, var(--cream) 24px); display: grid; place-items: center; color: var(--muted); border: 1px solid var(--line); }
+@media (max-width: 860px){ .contact-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,30 @@
+.menu-hero { background: var(--ink); color: #fff; padding: 48px 0 130px; position: relative; }
+.menu-hero h1 { color: #fff; font-size: clamp(2.2rem,5vw,3.4rem); }
+.menu-hero p { color: #cfc7b8; max-width: 50ch; margin-top: 10px; }
+.search-bar { max-width: var(--maxw); margin: -86px auto 0; padding-inline: 24px; position: relative; z-index: 5; }
+.search-card { background: var(--paper); border-radius: var(--r-lg); box-shadow: var(--shadow); padding: 18px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.search-card .input-icon { flex: 1; min-width: 240px; }
+.search-card .input-icon i { font-size: 1.05rem; }
+.search-card .input { padding: 15px 15px 15px 44px; font-size: 1.05rem; border-radius: var(--r); }
+.sel-sort { min-width: 190px; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 6px; }
+.results-meta { display: flex; justify-content: space-between; align-items: center; margin: 18px 0 22px; flex-wrap: wrap; gap: 10px; }
+.results-meta b { color: var(--ink); }
+.empty { text-align: center; padding: 70px 20px; color: var(--muted); }
+.empty i { font-size: 3rem; color: var(--line-strong); margin-bottom: 14px; }
+
+/* cart drawer */
+.cartd { position: fixed; inset: 0; z-index: 120; display: none; }
+.cartd.open { display: block; }
+.cartd__bg { position: absolute; inset: 0; background: rgba(32,29,24,.5); }
+.cartd__panel { position: absolute; right: 0; top: 0; height: 100%; width: min(420px, 92vw); background: var(--cream); display: flex; flex-direction: column; box-shadow: var(--shadow-lg); }
+.cartd__head { padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); background: var(--paper); }
+.cartd__head h3 { font-size: 1.5rem; }
+.cartd__items { flex: 1; overflow: auto; padding: 18px 24px; display: flex; flex-direction: column; gap: 14px; }
+.ci { display: flex; gap: 13px; align-items: center; }
+.ci img { width: 64px; height: 64px; border-radius: 12px; object-fit: cover; }
+.ci__name { font-weight: 700; font-size: .95rem; line-height: 1.25; }
+.ci__price { color: var(--muted); font-size: .85rem; }
+.cartd__foot { padding: 20px 24px; border-top: 1px solid var(--line); background: var(--paper); }
+.cartd__total { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+.cartd__total .t { font-family: var(--serif); font-size: 1.7rem; }

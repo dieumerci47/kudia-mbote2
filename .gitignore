@@ -1,0 +1,28 @@
+# Dépendances
+/vendor/
+node_modules/
+
+# Configuration locale / secrets
+*.local
+.env
+.env.*
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / éditeurs
+.idea/
+.vscode/
+*.swp
+
+# Outils
+.qodo/
+
+# Uploads / fichiers générés
+/uploads/
+*.cache
